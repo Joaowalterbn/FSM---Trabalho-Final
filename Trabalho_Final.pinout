@@ -1,0 +1,51 @@
+//****************************************************************************** 
+//(c) 2023, 2024, 2025 Andre Reis - UFRGS - InPlace 
+//Module name : saci_pitanga
+//Description : pinout file form mapping saci_pitanga module 
+//              on a pitanga S-board
+//******************************************************************************/
+// Descrição : arquivo de pinagem contendo o mapeamento do módulo counter2b para
+//             a placa T (T-board).
+//  MODULE PORT     BOARD COMPONENT
+    clk         =   btn0;
+    rst         =   sw0;
+
+// Mapeamento dos bits de saída do contador para os LEDs
+    oEA[0]      =   led0;
+    oEA[1]      =   led1;
+    oEA[2]      =   led2;
+// Mapeamento dos bits de saída do decodificador para o display de 7 segmentos
+    d0Out[0]      =   segd0.g_on;
+    d0Out[1]      =   segd0.f_on;
+    d0Out[2]      =   segd0.e_on;
+    d0Out[3]      =   segd0.d_on;
+    d0Out[4]      =   segd0.c_on;
+    d0Out[5]      =   segd0.b_on;
+    d0Out[6]      =   segd0.a_on;
+    oEndMem_MS         =   segd2.dp_on;
+
+    d1Out[0]      =   segd1.g_on;
+    d1Out[1]      =   segd1.f_on;
+    d1Out[2]      =   segd1.e_on;
+    d1Out[3]      =   segd1.d_on;
+    d1Out[4]      =   segd1.c_on;
+    d1Out[5]      =   segd1.b_on;
+    d1Out[6]      =   segd1.a_on;
+
+
+    d2Out[0]      =   segd2.g_on;
+    d2Out[1]      =   segd2.f_on;
+    d2Out[2]      =   segd2.e_on;
+    d2Out[3]      =   segd2.d_on;
+    d2Out[4]      =   segd2.c_on;
+    d2Out[5]      =   segd2.b_on;
+    d2Out[6]      =   segd2.a_on;
+
+
+    d3Out[0]      =   segd3.g_on;
+    d3Out[1]      =   segd3.f_on;
+    d3Out[2]      =   segd3.e_on;
+    d3Out[3]      =   segd3.d_on;
+    d3Out[4]      =   segd3.c_on;
+    d3Out[5]      =   segd3.b_on;
+    d3Out[6]      =   segd3.a_on;
